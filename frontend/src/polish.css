@@ -1,0 +1,146 @@
+/* Genel görsel cila — mevcut class isimlerinin üzerine yazar,
+   hiçbir component/sayfa dosyasına dokunmadan tüm uygulamayı etkiler. */
+
+/* ---------- Kartlar: gölge + daha yumuşak köşeler ---------- */
+.stat-card,
+.dashboard__panel,
+.data-table-wrapper,
+.inline-form,
+.login-page__form,
+.week-add-form,
+.meeting-form,
+.poc-detail__runway,
+.notes-drawer__item,
+.criteria-modal__item,
+.calendar-detail {
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow var(--transition-fast), transform var(--transition-fast);
+}
+
+.stat-card:hover,
+.dashboard__panel:hover {
+    box-shadow: var(--shadow-md);
+}
+
+/* ---------- Tıklanabilir kartlar: hafif kalkma efekti ---------- */
+.poc-mini-card,
+.week-card--clickable,
+.calendar-grid__cell,
+.task-item__clickable {
+    transition: box-shadow var(--transition-fast), transform var(--transition-fast), border-color var(--transition-fast);
+}
+
+.poc-mini-card:hover,
+.week-card--clickable:hover {
+    box-shadow: var(--shadow-sm);
+    transform: translateY(-1px);
+}
+
+/* ---------- Butonlar: daha yumuşak geçişler + basılma efekti ---------- */
+.primary-button,
+.edit-button,
+.delete-button,
+.criteria-button,
+.pagination__button,
+.poc-detail__add-button,
+.poc-actions__button,
+.login-page__submit {
+    border-radius: var(--radius-sm);
+    transition: all var(--transition-fast);
+}
+
+.primary-button:hover {
+    box-shadow: var(--shadow-sm);
+    transform: translateY(-1px);
+}
+
+.primary-button:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+
+/* ---------- Modal / Drawer: daha belirgin gölge ---------- */
+.modal-box {
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+}
+
+.drawer-box {
+    box-shadow: -12px 0 32px rgba(27, 36, 48, 0.12);
+}
+
+/* ---------- Sidebar: aktif sayfa göstergesi + yumuşak geçiş ---------- */
+.sidebar__link {
+    position: relative;
+    transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.sidebar__link--active::before {
+    content: "";
+    position: absolute;
+    left: -16px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 3px;
+    height: 60%;
+    background: var(--color-brand);
+    border-radius: 0 4px 4px 0;
+}
+
+.sidebar {
+    box-shadow: var(--shadow-sm);
+}
+
+/* ---------- Tablo satırları: daha yumuşak hover ---------- */
+.data-table tbody tr {
+    transition: background-color var(--transition-fast);
+}
+
+.data-table-wrapper {
+    border: none;
+}
+
+/* ---------- Durum rozetleri: hafif gölge ile derinlik ---------- */
+.status-badge {
+    box-shadow: var(--shadow-sm);
+}
+
+/* ---------- Input/select: focus durumunda daha belirgin ---------- */
+.text-input,
+.select-input,
+.login-page__input,
+.poc-detail__input,
+.poc-detail__textarea {
+    transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.text-input:focus,
+.select-input:focus,
+.login-page__input:focus,
+.poc-detail__input:focus,
+.poc-detail__textarea:focus {
+    box-shadow: 0 0 0 3px var(--color-brand-dim);
+}
+
+/* ---------- Başlıklar: hafif letter-spacing, daha profesyonel görünüm ---------- */
+.page-header__title,
+.dashboard__title,
+.poc-detail__title,
+.login-page__title {
+    letter-spacing: -0.01em;
+}
+
+/* ---------- Dashboard stat kartları: sayı vurgusu ---------- */
+.stat-card {
+    padding: 20px;
+}
+
+.stat-card__value {
+    font-size: 28px;
+}
+
+/* ---------- Genel: body'ye çok hafif bir doku/gradient ---------- */
+body {
+    background-image: radial-gradient(circle at top left, rgba(45, 91, 255, 0.03), transparent 40%);
+}

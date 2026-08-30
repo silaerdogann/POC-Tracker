@@ -1,0 +1,319 @@
+/* Müşteriler ve POC listesi gibi tablo içeren sayfalarda ortak kullanılır */
+
+.page-header {
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.page-header__title {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--color-ink);
+  margin: 0;
+}
+
+.page-header__subtitle {
+  margin-top: 4px;
+  font-size: 14px;
+  color: var(--color-ink-muted);
+}
+
+.primary-button {
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  background: var(--color-brand);
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  color: white;
+  transition: opacity 0.15s ease;
+}
+
+.primary-button:hover {
+  opacity: 0.9;
+}
+
+.text-input {
+  margin-bottom: 16px;
+  width: 280px;
+  border-radius: 8px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  padding: 8px 12px;
+  font-size: 14px;
+  outline: none;
+}
+
+.text-input:focus {
+  border-color: var(--color-brand);
+}
+
+.select-input {
+  border-radius: 8px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  padding: 8px 12px;
+  font-size: 14px;
+  outline: none;
+}
+
+.select-input:focus {
+  border-color: var(--color-brand);
+}
+
+.data-table-wrapper {
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  overflow: hidden;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.data-table thead tr {
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+  font-size: 12px;
+  color: var(--color-ink-muted);
+}
+
+.data-table th {
+  padding: 12px 16px;
+  font-weight: 500;
+}
+
+.data-table td {
+  padding: 12px 16px;
+}
+
+.data-table tbody tr {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.data-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.data-table tbody tr:hover {
+  background: var(--color-bg);
+}
+
+.data-table__name {
+  font-weight: 500;
+  color: var(--color-ink);
+}
+
+.data-table__muted {
+  color: var(--color-ink-muted);
+}
+
+.data-table__mono {
+  font-family: var(--font-mono);
+  color: var(--color-ink);
+}
+
+.data-table__link {
+  font-weight: 500;
+  color: var(--color-ink);
+}
+
+.data-table__link:hover {
+  color: var(--color-brand);
+}
+
+.data-table__empty {
+  padding: 32px 16px;
+  text-align: center;
+  color: var(--color-ink-muted);
+}
+
+.filters-row {
+  margin-bottom: 16px;
+  display: flex;
+  gap: 12px;
+}
+
+.pagination {
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+  color: var(--color-ink-muted);
+}
+
+.pagination__buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.pagination__button {
+  border-radius: 8px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  padding: 6px 12px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.pagination__button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.inline-form {
+  margin-bottom: 16px;
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  padding: 16px;
+}
+
+.inline-form__row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.inline-form__row .text-input,
+.inline-form__row .select-input {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+.inline-form__error {
+  margin-bottom: 12px;
+  font-size: 13px;
+  color: var(--color-status-lost);
+}
+
+.delete-button {
+  border: 1px solid var(--color-status-lost);
+  background: transparent;
+  color: var(--color-status-lost);
+  border-radius: 6px;
+  position: relative;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  font-size: 0;
+  cursor: pointer;
+}
+
+.delete-button::after {
+  content: "×";
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.delete-button:hover::before,
+.edit-button:hover::before {
+  position: absolute;
+  z-index: 1;
+  bottom: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 4px;
+  background: var(--color-ink);
+  padding: 4px 6px;
+  color: white;
+  font-size: 11px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.delete-button:hover::before {
+  content: "Sil";
+}
+
+.delete-button:hover {
+  background: var(--color-status-lost-dim);
+}
+
+.data-table__actions {
+  display: flex;
+  gap: 6px;
+}
+
+.edit-button {
+  border: 1px solid var(--color-brand);
+  background: transparent;
+  color: var(--color-brand);
+  border-radius: 6px;
+  position: relative;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  font-size: 0;
+  cursor: pointer;
+}
+
+.edit-button::after {
+  content: "✎";
+  font-size: 16px;
+}
+
+.edit-button:hover::before {
+  content: "Düzenle";
+}
+
+.edit-button:hover {
+  background: var(--color-brand-dim);
+}
+
+/* Liste aksiyonları için genel stillerle çakışmayan ikon düğmeleri */
+.data-table__actions .delete-button,
+.data-table__actions .edit-button {
+  display: inline-grid;
+  place-items: center;
+}
+
+.data-table__actions .delete-button {
+  position: relative;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  font-size: 0 !important;
+  line-height: 0;
+}
+
+.data-table__actions .delete-button::after {
+  content: "\00d7";
+  display: block;
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+
+.inline-form__hint {
+  margin: -4px 0 12px 0;
+  font-size: 12px;
+  color: var(--color-ink-muted);
+}
+
+
+.criteria-button {
+  border: 1px solid var(--color-status-active);
+  background: transparent;
+  color: var(--color-status-active);
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.criteria-button:hover {
+  background: var(--color-status-active-dim);
+}

@@ -1,0 +1,39 @@
+.runway-bar {
+  width: 100%;
+}
+
+.runway-bar__track {
+  height: 6px;
+  width: 100%;
+  border-radius: 9999px;
+  background: var(--color-border);
+  overflow: hidden;
+}
+
+.runway-bar__fill {
+  height: 100%;
+  border-radius: 9999px;
+}
+
+.runway-bar__fill--brand {
+  background: var(--color-brand);
+}
+
+.runway-bar__fill--risk {
+  background: var(--color-status-risk);
+}
+
+.runway-bar__fill--won {
+  background: var(--color-status-active);
+}
+
+.runway-bar__fill--lost {
+  background: var(--color-status-lost);
+}
+
+.runway-bar__labels {
+  margin-top: 4px;
+  font-size: 12px;
+  font-family: var(--font-mono);
+  color: var(--color-ink-muted);
+}

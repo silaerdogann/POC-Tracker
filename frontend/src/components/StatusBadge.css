@@ -1,0 +1,34 @@
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 9999px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.status-badge__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 9999px;
+}
+
+/* Durum renkleri */
+.status-badge--planned { color: var(--color-status-done); background: var(--color-status-done-dim); }
+.status-badge--planned .status-badge__dot { background: var(--color-status-done); }
+
+.status-badge--in_progress { color: var(--color-brand); background: var(--color-brand-dim); }
+.status-badge--in_progress .status-badge__dot { background: var(--color-brand); }
+
+.status-badge--at_risk { color: var(--color-status-risk); background: var(--color-status-risk-dim); }
+.status-badge--at_risk .status-badge__dot { background: var(--color-status-risk); }
+
+.status-badge--completed_won { color: var(--color-status-active); background: var(--color-status-active-dim); }
+.status-badge--completed_won .status-badge__dot { background: var(--color-status-active); }
+
+.status-badge--completed_lost { color: var(--color-status-lost); background: var(--color-status-lost-dim); }
+.status-badge--completed_lost .status-badge__dot { background: var(--color-status-lost); }
+
+.status-badge--cancelled { color: var(--color-status-lost); background: var(--color-status-lost-dim); }
+.status-badge--cancelled .status-badge__dot { background: var(--color-status-lost); }

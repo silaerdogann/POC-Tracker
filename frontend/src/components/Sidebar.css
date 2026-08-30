@@ -1,0 +1,150 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 240px;
+  border-right: 1px solid var(--color-border);
+  background: var(--color-surface);
+  padding: 20px 16px;
+}
+
+.sidebar__brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 32px;
+  padding: 0 8px;
+}
+
+.sidebar__logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: var(--color-brand);
+  color: white;
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.sidebar__brand-name {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.sidebar__nav {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.sidebar__link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-ink-muted);
+  transition: background-color 0.15s ease;
+}
+
+.sidebar__link:hover {
+  background: var(--color-bg);
+}
+
+.sidebar__link--active {
+  background: var(--color-brand-dim);
+  color: var(--color-brand);
+}
+
+.sidebar__footer {
+  border-top: 1px solid var(--color-border);
+  padding-top: 12px;
+}
+
+.sidebar__user {
+  padding: 0 8px;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.sidebar__user-name {
+  font-weight: 500;
+  color: var(--color-ink);
+}
+
+.sidebar__user-email {
+  font-size: 12px;
+  color: var(--color-ink-muted);
+}
+
+.sidebar__logout {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-ink-muted);
+}
+
+.sidebar__logout:hover {
+  background: var(--color-bg);
+}
+
+/* Bu bloğu kendi Sidebar.css dosyanın SONUNA ekle */
+
+.sidebar__logo {
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-display);
+}
+
+.sidebar__product-menu {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  z-index: 50;
+  width: 200px;
+  border-radius: 10px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  padding: 8px;
+}
+
+.sidebar__product-menu-title {
+  margin: 0 0 4px 4px;
+  font-size: 11px;
+  color: var(--color-ink-muted);
+  text-transform: uppercase;
+}
+
+.sidebar__product-menu-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border: none;
+  background: transparent;
+  padding: 6px 8px;
+  border-radius: 6px;
+  font-size: 13px;
+  color: var(--color-ink);
+  cursor: pointer;
+}
+
+.sidebar__product-menu-item:hover {
+  background: var(--color-bg);
+}

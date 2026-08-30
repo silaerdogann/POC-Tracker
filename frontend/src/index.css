@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* ---------- Tasarım değişkenleri (design tokens) ---------- */
+:root {
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-bg: #F5F7FA;
+  --color-surface: #FFFFFF;
+  --color-ink: #1B2430;
+  --color-ink-muted: #5B6572;
+  --color-border: #E2E6EC;
+
+  --color-brand: #2D5BFF;
+  --color-brand-dim: #EAEFFF;
+
+  --color-status-active: #1F9D6C;
+  --color-status-active-dim: #E4F5EC;
+  --color-status-risk: #D97706;
+  --color-status-risk-dim: #FDF1DE;
+  --color-status-done: #64748B;
+  --color-status-done-dim: #EEF1F4;
+  --color-status-lost: #DC2626;
+  --color-status-lost-dim: #FCEAEA;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  --shadow-sm: 0 1px 2px rgba(27, 36, 48, 0.06);
+  --shadow-md: 0 4px 16px rgba(27, 36, 48, 0.08);
+  --shadow-lg: 0 12px 32px rgba(27, 36, 48, 0.12);
+
+  --transition-fast: 0.15s ease;
+}
+
+/* ---------- Reset ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}

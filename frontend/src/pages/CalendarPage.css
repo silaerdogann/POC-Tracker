@@ -1,0 +1,189 @@
+.calendar-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 12px;
+}
+
+.calendar-nav__label {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 15px;
+    color: var(--color-ink);
+    min-width: 140px;
+    text-align: center;
+}
+
+/* İki Sütunlu Sayfa Düzeni (Layout) */
+.calendar-layout {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+}
+
+.calendar-main {
+    flex: 0 0 73%;
+}
+
+.calendar-sidebar {
+    flex: 1;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    padding: 20px;
+    position: sticky;
+    top: 24px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 4px;
+}
+
+.calendar-grid__weekday {
+    text-align: center;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--color-ink-muted);
+    padding: 4px 0;
+}
+
+.calendar-grid__cell {
+    aspect-ratio: 1;
+    border-radius: 8px;
+    border: 1px solid var(--color-border);
+    background: var(--color-surface);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    color: var(--color-ink);
+}
+
+.calendar-grid__cell:hover {
+    border-color: var(--color-brand);
+}
+
+.calendar-grid__cell--empty {
+    border: none;
+    background: transparent;
+    cursor: default;
+}
+
+.calendar-grid__cell--today {
+    border-color: #f59e0b;
+    background: #fef3c7;
+    font-weight: 600;
+}
+
+.calendar-grid__cell--selected {
+    border-color: var(--color-brand) !important;
+    background-color: var(--color-brand-dim) !important;
+    font-weight: 600;
+}
+
+.calendar-grid__cell--today.calendar-grid__cell--selected {
+    border-color: var(--color-brand) !important;
+    background-color: #bfdbfe !important;
+    font-weight: 700;
+}
+
+.calendar-grid__dots {
+    display: flex;
+    gap: 2px;
+}
+
+.calendar-grid__dot {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+}
+
+.calendar-grid__dot--task {
+    background: var(--color-brand);
+}
+
+.calendar-grid__dot--meeting {
+    background: #9333EA;
+}
+
+.calendar-grid__dot--note {
+    background: var(--color-status-risk);
+}
+
+/* Sağ Panel (Sidebar) İç Detay Stilleri */
+.calendar-sidebar__title {
+    margin: 0 0 16px 0;
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--color-ink);
+    border-bottom: 1px solid var(--color-border);
+    padding-bottom: 10px;
+}
+
+.calendar-sidebar__item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.calendar-sidebar__item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.calendar-sidebar__row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.calendar-sidebar__content {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-ink);
+    word-break: break-word;
+}
+
+.calendar-detail__badge {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 9999px;
+    flex-shrink: 0;
+}
+
+.calendar-detail__badge--task {
+    background: var(--color-brand-dim);
+    color: var(--color-brand);
+}
+
+.calendar-detail__badge--meeting {
+    background: #F3E8FF;
+    color: #9333EA;
+}
+
+.calendar-detail__badge--note {
+    background: var(--color-status-risk-dim);
+    color: var(--color-status-risk);
+}
+
+.calendar-detail__link {
+    font-size: 12px;
+    color: var(--color-ink-muted);
+}
+
+.calendar-detail__link:hover {
+    color: var(--color-brand);
+}
