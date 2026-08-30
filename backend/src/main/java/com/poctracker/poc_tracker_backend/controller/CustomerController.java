@@ -11,7 +11,6 @@ import org.springframework.security.access.prepost.PreAuthorize;
 
 @RestController
 @RequestMapping("/api/customers")
-@CrossOrigin(origins = "http://localhost:5173")
 public class CustomerController {
 
     private final CustomerRepository customerRepository;

@@ -12,7 +12,6 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/pocs")
-@CrossOrigin(origins = "http://localhost:5173")
 public class PocController {
 
     private final PocRepository pocRepository;
